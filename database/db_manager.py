@@ -2,9 +2,11 @@
 import sqlite3
 import os
 
-# Ruta a la base de datos (en la raíz del proyecto)
-DB_PATH = os.path.join(os.path.dirname(__file__), "..", "ark_gesfinpro.db")
+# Ruta: ahora dentro de la carpeta database/
+DB_PATH = os.path.join(os.path.dirname(__file__), "ark_gesfinpro.db")
 DB_PATH = os.path.abspath(DB_PATH)
+
+print(f"🔧 [db_manager] Base de datos ubicada en: {DB_PATH}")
 
 def conectar():
     """
